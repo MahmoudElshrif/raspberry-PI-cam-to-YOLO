@@ -1,0 +1,11 @@
+<html>
+<body style="margin:0;background:#000">
+  <img id="f" src="output.jpg" style="max-width:100%">
+  <script>
+    const f = document.getElementById('f');
+    const next = () => { f.src = 'output.jpg?' + Date.now(); };
+    f.onload = f.onerror = () => setTimeout(next, 5);
+    setTimeout(() => { f.onload(); }, 0);
+  </script>
+</body>
+</html>
